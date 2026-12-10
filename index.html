@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="theme-color" content="#eeeff1">
+    <meta name="description" content="Portafolio personal de Mambo: habilidades, modelo 3D y contacto.">
+    <title>Portafolio | Mambo</title>
+    <!-- Aplica el tema guardado ANTES de pintar para evitar el parpadeo blanco -->
+    <script>try{document.documentElement.dataset.tema=localStorage.getItem("tema")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+    <noscript><style>#loader{display:none}</style></noscript>
+</head>
+<body>
+
+    <!-- Loader: se oculta cuando termina de cargar la página (ver script.js) -->
+    <div id="loader" role="status" aria-live="polite"><div class="spinner"></div><p>Cargando portafolio…</p></div>
+
+    <header class="topbar">
+        <nav>
+            <div class="left">
+                <a href="#inicio">Mambo</a>
+            </div>
+
+            <ul class="menu">
+                <li><a href="#sobremi">Sobre mí</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#mambo3d">3D</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <div class="right">
+                <form class="buscador" id="buscador" role="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="buscar" placeholder="Buscar" aria-label="Buscar en el portafolio">
+                </form>
+
+                <button type="button" id="btnTema" class="switch-tema" role="switch" aria-checked="false" aria-label="Modo oscuro">
+                    <span class="knob"><i class="fa-solid fa-sun"></i><i class="fa-solid fa-moon"></i></span>
+                </button>
+
+                <a href="http://github.com" target="_blank" rel="noopener noreferrer" aria-label="Github">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="http://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Linkedin">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:mambo@example.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section" id="inicio">
+            <div class="text">
+                <h2>Hola, soy Mambo 🖐</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Repudiandae fugiat enim veritatis minus totam placeat 
+                    dolore incidunt aspernatur, reiciendis necessitatibus, 
+                    sit perferendis, itaque corrupti consectetur harum. 
+                    Totam, a aliquid ullam dolore unde quaerat deserunt 
+                    cum, nisi similique numquam temporibus ut eius 
+                    architecto est iure nulla enim veniam rem. 
+                    Quas, dolores!</p>
+
+                    <div class="links">
+                        <a href="#skills">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Skills</span>
+                        </a>
+
+                        <a href="#mambo3d">
+                            <i class="fa-solid fa-cube"></i>
+                            <span>Modelo 3D</span>
+                        </a>
+
+                        <a href="#contacto">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Contacto</span>
+                        </a>
+                    </div>
+            </div>
+
+            <div class="headshot">
+                <img src="img/mambo.jpg" alt="mambo headshot">
+            </div>
+        </section>
+
+        <section id="sobremi" class="sobremi">
+            <div class="sobremi-texto">
+                <h2>Sobre mí</h2>
+                <p><span>Hola, soy Mambo.</span> Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Repudiandae fugiat enim veritatis minus totam placeat
+                    dolore incidunt aspernatur, reiciendis necessitatibus.</p>
+
+                <div class="stack">
+                    <i class="fa-brands fa-html5" title="HTML"></i>
+                    <i class="fa-brands fa-css3-alt" title="CSS"></i>
+                    <i class="fa-brands fa-js" title="JavaScript"></i>
+                    <i class="fa-brands fa-node-js" title="Node.js"></i>
+                    <i class="fa-brands fa-react" title="React.js"></i>
+                </div>
+            </div>
+
+            <ul class="ficha">
+                <li>
+                    <i class="fa-solid fa-user"></i>
+                    <div><strong>Nombre</strong>Mambo</div>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    <div><strong>Email</strong><a href="mailto:mambo@example.com">mambo@example.com</a></div>
+                </li>
+                <li>
+                    <i class="fa-brands fa-github"></i>
+                    <div><strong>Github</strong><a href="http://github.com" target="_blank" rel="noopener noreferrer">github.com</a></div>
+                </li>
+                <li>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <div><strong>Linkedin</strong><a href="http://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com</a></div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="text">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+                Non quas dolorem cupiditate distinctio. Eum quasi dolor 
+                soluta facere numquam, provident nesciunt quia architecto 
+                deserunt quaerat consectetur at optio praesentium sed!
+            </div>
+
+            <div class="cells">
+                <div class="cell" data-nivel="85">
+                    <img src="img/HTML-Logo.webp" alt="html logo">
+                    <div class="cell-info">
+                        <span>HTML</span>
+                        <div class="barra"></div>
+                    </div>
+                    <b class="pct">0%</b>
+                </div>
+
+                <div class="cell" data-nivel="75">
+                    <img src="img/CSS-Logo.webp" alt="css logo">
+                    <div class="cell-info">
+                        <span>CSS</span>
+                        <div class="barra"></div>
+                    </div>
+                    <b class="pct">0%</b>
+                </div>
+
+                <div class="cell" data-nivel="65">
+                    <img src="img/JS-Logo.webp" alt="javascript logo">
+                    <div class="cell-info">
+                        <span>JavaScript</span>
+                        <div class="barra"></div>
+                    </div>
+                    <b class="pct">0%</b>
+                </div>
+
+                <div class="cell" data-nivel="45">
+                    <img src="img/Node-Logo.webp" alt="node logo">
+                    <div class="cell-info">
+                        <span>Node.js</span>
+                        <div class="barra"></div>
+                    </div>
+                    <b class="pct">0%</b>
+                </div>
+
+                <div class="cell" data-nivel="50">
+                    <img src="img/REACT-Logo.webp" alt="react logo">
+                    <div class="cell-info">
+                        <span>React.js</span>
+                        <div class="barra"></div>
+                    </div>
+                    <b class="pct">0%</b>
+                </div>
+            </div>
+        </section>
+
+        <!-- ✏️ EDITA: cambia títulos, descripciones y los links (ahora van a github.com) -->
+        <section id="proyectos" class="proyectos">
+            <h2>Proyectos</h2>
+            <div class="proy-barra">
+                <div class="filtros" role="group" aria-label="Filtrar proyectos">
+                    <button type="button" class="filtro activo" data-filtro="todos">Todos</button>
+                    <button type="button" class="filtro" data-filtro="web">Web</button>
+                    <button type="button" class="filtro" data-filtro="java">Java</button>
+                    <button type="button" class="filtro" data-filtro="movil">Móvil</button>
+                    <button type="button" class="filtro" data-filtro="sistemas">Sistemas</button>
+                </div>
+                <p class="contador" aria-live="polite"><b id="contadorProy">5</b> proyectos</p>
+            </div>
+            <div class="proy-grid">
+                <article class="proy" data-cat="web" tabindex="0">
+                    <div class="carta">
+                        <div class="cara frente">
+                            <div class="cabeza"><span>Web</span><b>#01</b></div>
+                            <div class="arte"><i class="fa-solid fa-globe"></i></div>
+                            <h3>Halo Archive</h3>
+                            <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+                        </div>
+                        <div class="cara dorso">
+                            <h3>Halo Archive</h3>
+                            <p>Sitio sobre el universo de Halo con páginas de personajes, armas y vehículos.</p>
+                            <a href="http://github.com" target="_blank" rel="noopener noreferrer">Ver proyecto <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="proy" data-cat="java" tabindex="0">
+                    <div class="carta">
+                        <div class="cara frente">
+                            <div class="cabeza"><span>Java</span><b>#02</b></div>
+                            <div class="arte"><i class="fa-solid fa-comments"></i></div>
+                            <h3>Chat con sockets</h3>
+                            <ul class="tags"><li>Java</li><li>Sockets</li></ul>
+                        </div>
+                        <div class="cara dorso">
+                            <h3>Chat con sockets</h3>
+                            <p>Chat en Java con servidor y clientes con interfaz gráfica.</p>
+                            <a href="http://github.com" target="_blank" rel="noopener noreferrer">Ver proyecto <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="proy" data-cat="movil" tabindex="0">
+                    <div class="carta">
+                        <div class="cara frente">
+                            <div class="cabeza"><span>Móvil</span><b>#03</b></div>
+                            <div class="arte"><i class="fa-solid fa-box"></i></div>
+                            <h3>Envíos Exp.</h3>
+                            <ul class="tags"><li>Flutter</li><li>Dart</li></ul>
+                        </div>
+                        <div class="cara dorso">
+                            <h3>Envíos Exp.</h3>
+                            <p>App con pantalla para cotizar envíos según largo, alto y ancho.</p>
+                            <a href="http://github.com" target="_blank" rel="noopener noreferrer">Ver proyecto <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="proy" data-cat="sistemas" tabindex="0">
+                    <div class="carta">
+                        <div class="cara frente">
+                            <div class="cabeza"><span>Sistemas</span><b>#04</b></div>
+                            <div class="arte"><i class="fa-solid fa-industry"></i></div>
+                            <h3>ERP para Herdez</h3>
+                            <ul class="tags"><li>Odoo</li><li>PostgreSQL</li></ul>
+                        </div>
+                        <div class="cara dorso">
+                            <h3>ERP para Herdez</h3>
+                            <p>Propuesta de ERP con módulos de CRM, cadena de suministro, RH y BI.</p>
+                            <a href="http://github.com" target="_blank" rel="noopener noreferrer">Ver proyecto <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="proy" data-cat="sistemas" tabindex="0">
+                    <div class="carta">
+                        <div class="cara frente">
+                            <div class="cabeza"><span>Sistemas</span><b>#05</b></div>
+                            <div class="arte"><i class="fa-solid fa-phone"></i></div>
+                            <h3>Telefonía IP</h3>
+                            <ul class="tags"><li>Cisco CME</li><li>Debian</li></ul>
+                        </div>
+                        <div class="cara dorso">
+                            <h3>Telefonía IP</h3>
+                            <p>Servidor de VoIP configurado con Cisco CME y Debian 13.</p>
+                            <a href="http://github.com" target="_blank" rel="noopener noreferrer">Ver proyecto <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="mambo3d" class="mambo3d">
+            <div class="mambo3d-info">
+                <h2>Mambo</h2>
+                <p>Arrastra para girar a Mambo y las tecnologías que lo rodean.</p>
+                <a href="https://skfb.ly/pPMzC" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-cube"></i>
+                    <span>Modelo original en Sketchfab</span>
+                </a>
+            </div>
+            <div class="visor">
+                <canvas id="lienzo3d" role="img" aria-label="Modelo 3D de Mambo rodeado de logos de tecnologías"></canvas>
+                <!-- Capa de carga: el modelo solo se descarga al verlo (o al pulsar el botón si la red es lenta) -->
+                <div class="visor-carga" id="visorCarga">
+                    <div class="spinner"></div>
+                    <button type="button" id="btn3d">Cargar modelo 3D</button>
+                    <small id="aviso3d"></small>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+            <div class="fila">
+                <form class="formulario" id="formContacto">
+                    <input type="text" name="nombre" placeholder="Tu nombre" required>
+                    <input type="email" name="correo" placeholder="Tu correo" required>
+                    <input type="text" name="tema" placeholder="Tema">
+                    <textarea name="mensaje" rows="6" placeholder="Mensaje" required></textarea>
+                    <button type="submit">
+                        <span>Enviar mensaje</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <ul class="info">
+                    <li>
+                        <a href="mailto:mambo@example.com">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>mambo@example.com</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="http://github.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            <span>Github</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="http://linkedin.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Linkedin</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Botón de soporte/contacto anclado al fondo de la pantalla -->
+    <a href="#contacto" class="fab-contacto" aria-label="Soporte y contacto">
+        <i class="fa-solid fa-headset"></i>
+        <span>Soporte</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
